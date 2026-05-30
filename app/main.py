@@ -10,9 +10,8 @@ from typing import Optional
 import sqlite3
 
 
-from database import init_db, dict_factory, DB_FILE
-from schemas import (BookResponse, BookCreate, BookUpdate)
-
+from app.database.db import init_db, dict_factory, DB_FILE
+from app.schemas.book import BookResponse, BookCreate, BookUpdate
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
